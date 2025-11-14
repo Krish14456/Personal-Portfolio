@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html class="" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Project Detail - Data Analyst Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+              "text-light-primary": "#222222",
+              "text-dark-primary": "#f6f7f8",
+              "text-light-secondary": "#6E6E73",
+              "text-dark-secondary": "#a1a1aa",
+              "code-bg": "#1E1E1E",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<script>
+        // On page load or when changing themes, best to add inline in `head` to avoid FOUC
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark')
+        } else {
+          document.documentElement.classList.remove('dark')
+        }
+        function toggleTheme() {
+          const htmlEl = document.documentElement;
+          if (htmlEl.classList.contains('dark')) {
+            htmlEl.classList.remove('dark');
+            localStorage.setItem('theme', 'light');
+          } else {
+            htmlEl.classList.add('dark');
+            localStorage.setItem('theme', 'dark');
+          }
+        }
+    </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-text-light-primary dark:text-text-dark-primary">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<header class="sticky top-0 z-50 w-full border-b border-slate-200/80 dark:border-slate-800/80 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<div class="flex items-center gap-4">
+<div class="size-6 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_330)">
+<path clip-rule="evenodd" d="M24 0.757355L47.2426 24L24 47.2426L0.757355 24L24 0.757355ZM21 35.7574V12.2426L9.24264 24L21 35.7574Z" fill="currentColor" fill-rule="evenodd"></path>
+</g>
+<defs>
+<clipPath id="clip0_6_330"><rect fill="white" height="48" width="48"></rect></clipPath>
+</defs>
+</svg>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-tight">Data Analyst Portfolio</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end items-center gap-4">
+<div class="flex items-center gap-6">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="index.html">Home</a>
+<a class="text-sm font-medium text-primary" href="projectportfolio.html">Projects</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="aboutme.html">About</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="contact.html">Contact</a>
+</div>
+<button aria-label="Toggle dark mode" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-text-light-secondary dark:text-text-dark-secondary hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors" onclick="toggleTheme()">
+<span class="material-symbols-outlined absolute transition-transform duration-300 ease-in-out dark:rotate-90 dark:opacity-0">light_mode</span>
+<span class="material-symbols-outlined absolute transition-transform duration-300 ease-in-out rotate-90 opacity-0 dark:rotate-0 dark:opacity-100">dark_mode</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-9 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-wide hover:opacity-90 transition-opacity">
+<span class="truncate">Resume</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main class="w-full max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+<div class="flex flex-col gap-16 sm:gap-24">
+<section class="text-center flex flex-col items-center gap-4">
+<h1 class="text-4xl md:text-6xl font-extrabold tracking-tighter">Sales Trend Analysis Using Power BI</h1>
+<p class="max-w-3xl text-lg md:text-xl text-text-light-secondary dark:text-text-dark-secondary">A comprehensive dashboard built in Power BI to analyze historical sales performance, uncover growth patterns, and provide actionable insights for data-driven decision-making.</p>
+<div class="flex gap-3 pt-3 flex-wrap justify-center">
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/10 dark:bg-primary/20 px-4">
+<p class="text-primary text-sm font-medium leading-normal">Data Visualization</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/10 dark:bg-primary/20 px-4">
+<p class="text-primary text-sm font-medium leading-normal">PowerBI</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/10 dark:bg-primary/20 px-4">
+<p class="text-primary text-sm font-medium leading-normal">Excel</p>
+</div>
+</div>
+</section>
+<section>
+<div class="grid grid-cols-2 md:grid-cols-4 border-t border-slate-200 dark:border-slate-800">
+<div class="flex flex-col gap-1 py-6 pr-2">
+<p class="text-sm font-medium text-text-light-secondary dark:text-text-dark-secondary">My Role</p>
+<p class="text-base font-medium">BI Developer / Data Analyst</p>
+</div>
+<div class="flex flex-col gap-1 py-6 pl-2 md:pl-4 md:border-l border-slate-200 dark:border-slate-800">
+<p class="text-sm font-medium text-text-light-secondary dark:text-text-dark-secondary">Timeline</p>
+<p class="text-base font-medium">3 Weeks (Aug 2025)</p>
+</div>
+<div class="flex flex-col gap-1 py-6 pr-2 border-t md:border-t-0 md:pl-4 md:border-l border-slate-200 dark:border-slate-800">
+<p class="text-sm font-medium text-text-light-secondary dark:text-text-dark-secondary">Tools Used</p>
+<p class="text-base font-medium">PowerBI,Excel</p>
+</div>
+</div>
+</section>
+<div class="flex flex-col gap-12">
+<section class="prose prose-lg max-w-none dark:prose-invert prose-headings:font-bold prose-headings:tracking-tight prose-p:text-text-light-secondary prose-p:dark:text-text-dark-secondary">
+<h2 class="text-[22px] font-bold leading-tight tracking-[-0.015em] mb-3 text-text-light-primary dark:text-text-dark-primary">Problem Statement</h2>
+<p>The company lacked a centralized and interactive system to track sales performance across different regions, product categories, and time periods. Sales data was scattered across multiple spreadsheets, making it difficult for stakeholders to identify trends, spot issues early, or forecast future performance.<br></br>
+
+The primary challenge was the absence of clear visibility into key metrics such as monthly revenue, top-performing products, seasonal dips, and sales contribution by region.
+This project aimed to build a dynamic Power BI dashboard that consolidates sales data, highlights emerging trends, and supports strategic planning.</p>
+</section>
+<section class="prose prose-lg max-w-none dark:prose-invert prose-headings:font-bold prose-headings:tracking-tight prose-p:text-text-light-secondary prose-p:dark:text-text-dark-secondary">
+<h2 class="text-[22px] font-bold leading-tight tracking-[-0.015em] mb-3 text-text-light-primary dark:text-text-dark-primary">Methodology &amp; Process</h2>
+<p>The development process followed a structured analytics approach:<br></br>
+
+1.Data Collection & Cleaning: Consolidated multiple Excel files into a single data model. Cleaned missing values, standardized formats, and created calculated columns where required.<br></br>
+
+2.Data Modeling: Designed a star schema with fact and dimension tables for efficient reporting and faster query performance.<br></br>
+
+3.DAX Measures: Created custom DAX calculations for KPIs such as YoY Growth, MoM Trends, Average Order Value, and Category Contribution.<br></br>
+
+4.Dashboard Development: Built interactive visuals including trend lines, bar charts, maps, and KPIs to highlight overall sales patterns and deep-dive insights.<br></br>
+
+5.Filtering & Drill-Downs: Added slicers for time period, region, product category, and sales channel, allowing stakeholders to explore data at multiple levels.<br></br>
+
+6.Publishing & Sharing: Deployed the report to Power BI Service with scheduled refreshes and secure access for leadership and sales teams.</p>
+</section>
+<section>
+<h2 class="text-[22px] font-bold leading-tight tracking-[-0.015em] mb-4 text-text-light-primary dark:text-text-dark-primary">Key Insights &amp; Results</h2>
+<div class="grid md:grid-cols-3 gap-6">
+<div class="bg-white dark:bg-slate-800/50 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all">
+<p class="text-4xl font-bold text-primary mb-2">15%</p>
+<h3 class="font-semibold mb-1">YoY Growth Identified</h3>
+<p class="text-sm text-text-light-secondary dark:text-text-dark-secondary">The dashboard revealed a consistent year-over-year increase driven by strong performance in specific regions and categories.</p>
+</div>
+<div class="bg-white dark:bg-slate-800/50 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all">
+<p class="text-4xl font-bold text-primary mb-2">Top 5</p>
+<h3 class="font-semibold mb-1">Revenue Drivers</h3>
+<p class="text-sm text-text-light-secondary dark:text-text-dark-secondary">Identified the highest-contributing SKUs, helping the team prioritize inventory and marketing efforts.</p>
+</div>
+<div class="bg-white dark:bg-slate-800/50 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all">
+<p class="text-4xl font-bold text-primary mb-2">Seasonality Patterns Detected</p>
+<h3 class="font-semibold mb-1">Better Forecasting</h3>
+<p class="text-sm text-text-light-secondary dark:text-text-dark-secondary">Clear monthly and quarterly trends allowed for more accurate demand planning and promotional timing.</p>
+</div>
+</div>
+</section>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

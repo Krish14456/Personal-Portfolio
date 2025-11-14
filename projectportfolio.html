@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Portfolio - Krish Patel</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#007AFF",
+              "background-light": "#F5F5F7",
+              "background-dark": "#101922",
+              "text-primary-light": "#1D1D1F",
+              "text-secondary-light": "#86868B",
+              "text-primary-dark": "#F5F7FA",
+              "text-secondary-dark": "#A8B4C4",
+              "card-light": "#FFFFFF",
+              "card-dark": "#1A2836",
+              "tag-light": "#E8E8ED",
+              "tag-dark": "#2C3A4A"
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "0.75rem", "xl": "1rem", "full": "9999px"},
+            boxShadow: {
+              'lift': '0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.03)',
+              'lift-lg': '0 25px 50px -12px rgba(0, 0, 0, 0.15)'
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+      .material-symbols-outlined.filled {
+        font-variation-settings: 'FILL' 1;
+      }
+      body, .dark body {
+        transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+      }
+    </style>
+<script>
+      // Function to toggle dark mode
+      function toggleTheme() {
+        document.documentElement.classList.toggle('dark');
+      }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-primary-light dark:text-text-primary-dark antialiased">
+<div class="relative flex min-h-screen w-full flex-col">
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex h-16 items-center justify-between border-b border-gray-200 dark:border-gray-800">
+<div class="flex items-center gap-3">
+<div class="size-6 text-primary">
+<svg fill="currentColor" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 42.4379C4 42.4379 14.0962 36.0744 24 41.1692C35.0664 46.8624 44 42.2078 44 42.2078L44 7.01134C44 7.01134 35.068 11.6577 24.0031 5.96913C14.0971 0.876274 4 7.27094 4 7.27094L4 42.4379Z"></path>
+</svg>
+</div>
+<h1 class="text-lg font-bold">Krish Patel</h1>
+</div>
+<div class="flex items-center gap-4">
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium text-text-secondary-light dark:text-text-secondary-dark hover:text-primary dark:hover:text-primary transition-colors" href="index.html">Home</a>
+<a class="text-sm font-medium text-text-primary-light dark:text-text-primary-dark" href="projectportfolio.html">Projects</a>
+<a class="text-sm font-medium text-text-secondary-light dark:text-text-secondary-dark hover:text-primary dark:hover:text-primary transition-colors" href="aboutme.html">About</a>
+<a class="text-sm font-medium text-text-secondary-light dark:text-text-secondary-dark hover:text-primary dark:hover:text-primary transition-colors" href="contact.html">Contact</a>
+</nav>
+<button aria-label="Toggle theme" class="relative flex h-8 w-8 items-center justify-center rounded-full bg-tag-light dark:bg-tag-dark text-text-secondary-light dark:text-text-secondary-dark transition-colors hover:text-primary dark:hover:text-primary" onclick="toggleTheme()">
+<span class="material-symbols-outlined absolute rotate-0 scale-100 transition-transform duration-300 dark:-rotate-90 dark:scale-0">light_mode</span>
+<span class="material-symbols-outlined absolute rotate-90 scale-0 transition-transform duration-300 dark:rotate-0 dark:scale-100">dark_mode</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow container mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+<div class="text-center mb-16">
+<h1 class="text-4xl sm:text-5xl md:text-6xl font-black tracking-tighter text-text-primary-light dark:text-text-primary-dark">My Projects</h1>
+<p class="mt-4 max-w-2xl mx-auto text-lg text-text-secondary-light dark:text-text-secondary-dark">A showcase of my work in data analysis and frontend development, crafted with precision and passion.</p>
+</div>
+<section>
+<h2 class="text-3xl font-bold tracking-tight text-text-primary-light dark:text-text-primary-dark mb-8">Data Analysis</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="group relative flex flex-col overflow-hidden rounded-xl bg-card-light dark:bg-card-dark shadow-lift transition-all duration-300 ease-in-out hover:-translate-y-2 hover:shadow-lift-lg">
+<img class="aspect-video w-full object-cover" data-alt="Abstract colorful bar chart on a dark background representing data visualization." src="assets/sales.jpg"/>
+<div class="flex flex-1 flex-col p-6">
+<a class="text-xl font-bold text-text-primary-light dark:text-text-primary-dark" href="projectdetail2.html">Sales Trend Analysis</a>
+<p class="mt-2 flex-grow text-sm text-text-secondary-light dark:text-text-secondary-dark">An in-depth analysis of sales data to identify key trends, seasonal patterns, and forecast future performance for a retail client.</p>
+<div class="mt-4 flex flex-wrap gap-2">
+<span class="rounded-full bg-tag-light dark:bg-tag-dark px-3 py-1 text-xs font-medium text-text-secondary-light dark:text-text-secondary-dark">PowerBI</span>
+<span class="rounded-full bg-tag-light dark:bg-tag-dark px-3 py-1 text-xs font-medium text-text-secondary-light dark:text-text-secondary-dark">Excel</span>
+<span class="rounded-full bg-tag-light dark:bg-tag-dark px-3 py-1 text-xs font-medium text-text-secondary-light dark:text-text-secondary-dark">SQL</span>
+</div>
+</div>
+</div>
+<div class="group relative flex flex-col overflow-hidden rounded-xl bg-card-light dark:bg-card-dark shadow-lift transition-all duration-300 ease-in-out hover:-translate-y-2 hover:shadow-lift-lg">
+<img class="aspect-video w-full object-cover" data-alt="A computer screen showing various charts and graphs for financial analysis." src="assets/workflow.jpg"/>
+<div class="flex flex-1 flex-col p-6">
+<a class="text-xl font-bold text-text-primary-light dark:text-text-primary-dark" href="projectdetail.html">Workflow Autmation</a>
+<p class="mt-2 flex-grow text-sm text-text-secondary-light dark:text-text-secondary-dark">Utilized clustering algorithms to segment customers based on purchasing behavior, enabling targeted marketing campaigns and improving engagement.</p>
+<div class="mt-4 flex flex-wrap gap-2">
+<span class="rounded-full bg-tag-light dark:bg-tag-dark px-3 py-1 text-xs font-medium text-text-secondary-light dark:text-text-secondary-dark">PowerAutomate</span>
+<span class="rounded-full bg-tag-light dark:bg-tag-dark px-3 py-1 text-xs font-medium text-text-secondary-light dark:text-text-secondary-dark">Python</span>
+<span class="rounded-full bg-tag-light dark:bg-tag-dark px-3 py-1 text-xs font-medium text-text-secondary-light dark:text-text-secondary-dark">Excel</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="mt-20">
+<h2 class="text-3xl font-bold tracking-tight text-text-primary-light dark:text-text-primary-dark mb-8">Frontend Development</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="group relative flex flex-col overflow-hidden rounded-xl bg-card-light dark:bg-card-dark shadow-lift transition-all duration-300 ease-in-out hover:-translate-y-2 hover:shadow-lift-lg">
+<img class="aspect-video w-full object-cover" data-alt="A mobile phone screen showing a sleek task management application." src="assets/expense.png"/>
+<div class="flex flex-1 flex-col p-6">
+<h3 class="text-xl font-bold text-text-primary-light dark:text-text-primary-dark">Expense Tracker</h3>
+<p class="mt-2 flex-grow text-sm text-text-secondary-light dark:text-text-secondary-dark">A lightweight expense tracker designed to record daily spending, categorize transactions, and provide clear insights into monthly budget patterns.</p>
+<div class="mt-4 flex flex-wrap gap-2">
+<span class="rounded-full bg-tag-light dark:bg-tag-dark px-3 py-1 text-xs font-medium text-text-secondary-light dark:text-text-secondary-dark">PHP</span>
+<span class="rounded-full bg-tag-light dark:bg-tag-dark px-3 py-1 text-xs font-medium text-text-secondary-light dark:text-text-secondary-dark">HTML</span>
+<span class="rounded-full bg-tag-light dark:bg-tag-dark px-3 py-1 text-xs font-medium text-text-secondary-light dark:text-text-secondary-dark">CSS</span>
+</div>
+<div class="mt-6 flex items-center gap-4">
+<a class="inline-flex items-center gap-2 text-sm font-semibold text-text-secondary-light dark:text-text-secondary-dark transition-colors hover:text-primary dark:hover:text-primary" href="https://github.com/Krish14456/Expense-Tracker.git"><span class="material-symbols-outlined text-base">code</span> View on GitHub</a>
+</div>
+</div>
+</div>
+<div class="group relative flex flex-col overflow-hidden rounded-xl bg-card-light dark:bg-card-dark shadow-lift transition-all duration-300 ease-in-out hover:-translate-y-2 hover:shadow-lift-lg">
+<img class="aspect-video w-full object-cover" data-alt="Code on a screen with a minimalist, dark theme, showing a React component." src="assets/port.png"/>
+<div class="flex flex-1 flex-col p-6">
+<h3 class="text-xl font-bold text-text-primary-light dark:text-text-primary-dark">Personal Portfolio Site</h3>
+<p class="mt-2 flex-grow text-sm text-text-secondary-light dark:text-text-secondary-dark">Designed and developed my personal portfolio to showcase my skills. Implemented with a focus on performance, accessibility, and clean design.</p>
+<div class="mt-4 flex flex-wrap gap-2">
+<span class="rounded-full bg-tag-light dark:bg-tag-dark px-3 py-1 text-xs font-medium text-text-secondary-light dark:text-text-secondary-dark">HTML</span>
+<span class="rounded-full bg-tag-light dark:bg-tag-dark px-3 py-1 text-xs font-medium text-text-secondary-light dark:text-text-secondary-dark">Tailwind.CSS</span>
+<span class="rounded-full bg-tag-light dark:bg-tag-dark px-3 py-1 text-xs font-medium text-text-secondary-light dark:text-text-secondary-dark">JavaScript</span>
+</div>
+<div class="mt-6 flex items-center gap-4">
+<a class="inline-flex items-center gap-2 text-sm font-semibold text-text-secondary-light dark:text-text-secondary-dark transition-colors hover:text-primary dark:hover:text-primary" href="https://github.com/Krish14456/Personal-Portfolio.git"><span class="material-symbols-outlined text-base">code</span> View on GitHub</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+</div>
+
+</body></html>
